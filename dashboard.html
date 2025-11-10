@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="navbar">
+      <h2>Clínica Sonrisa Feliz</h2>
+      <button onclick="logout()">Cerrar sesión</button>
+    </div>
+
+    <div class="container">
+      <h3 id="welcomeText"></h3>
+
+      <!-- PANEL PACIENTE -->
+      <div id="panelPaciente" class="panel hidden">
+        <h3>Panel del Paciente</h3>
+        <button onclick="window.location.href='paciente/citas.html'">
+          Mis Citas
+        </button>
+        <button onclick="window.location.href='paciente/historia_clinica.html'">
+          Historia Clínica
+        </button>
+        <button onclick="window.location.href='paciente/facturas.html'">
+          Mis Facturas
+        </button>
+      </div>
+
+      <!-- PANEL ODONTÓLOGO -->
+      <div id="panelOdontologo" class="panel hidden">
+        <h3>Panel del Odontólogo</h3>
+        <button onclick="window.location.href='agenda.html'">Agenda</button>
+        <button onclick="window.location.href='historia_clinica.html'">
+          Historia Clínica del Paciente
+        </button>
+        <button onclick="window.location.href='registrar_tratamiento.html'">
+          Registrar Tratamiento
+        </button>
+      </div>
+
+      <!-- PANEL ADMINISTRADOR -->
+      <div id="panelAdmin" class="panel hidden">
+        <h3>Panel del Administrador</h3>
+        <button onclick="window.location.href='pacientes.html'">
+          Gestión de Pacientes
+        </button>
+        <button onclick="window.location.href='odontologos.html'">
+          Gestión de Odontólogos
+        </button>
+        <button onclick="window.location.href='citas.html'">
+          Gestión de Citas
+        </button>
+        <button onclick="window.location.href='facturas.html'">
+          Facturación
+        </button>
+      </div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
